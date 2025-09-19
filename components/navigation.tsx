@@ -88,7 +88,7 @@ export function Navigation() {
           </div>
           <div className="flex lg:flex-row flex-col lg:gap-2 gap-3 lg:justify-start items-center">
             <Button variant="ghost" size="sm" asChild className="lg:w-auto w-8 h-8 p-0">
-              <a href="https://github.com/raviranjanpkr" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/githubravii" target="_blank" rel="noopener noreferrer">
                 <Github className="h-4 w-4" />
                 <span className="lg:ml-2 lg:inline hidden">GitHub</span>
               </a>

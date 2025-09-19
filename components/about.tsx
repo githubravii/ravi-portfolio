@@ -16,13 +16,15 @@ export function About() {
               Hugging Face models, OpenAI APIs, to develop intelligent data-driven solutions.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Skilled in performing data cleaning, exploratory data analysis (EDA), data visualization and LLMs for
+              Skilled in performing data cleaning, exploratory data analysis (EDA), data visualization, ETL and LLMs for
               real-world problem-solving. Passionate about leveraging data to extract insights, optimize
               decision-making, and build scalable AI-driven products.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Currently pursuing my Bachelor's in Computer Science Engineering and actively seeking opportunities to
-              apply my skills in data science and artificial intelligence to solve complex business challenges.
+              I have completed my Bachelor's in Computer Science Engineering and am passionate about applying Data Scientist 
+              and Artificial Intelligence to solve complex business challenges. With hands-on experience in machine learning, 
+              deep learning, and generative AI, I focus on building intelligent, data-driven solutions that deliver meaningful 
+              insights and real-world impact.
             </p>
           </div>
         </div>

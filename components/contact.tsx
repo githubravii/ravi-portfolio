@@ -52,14 +52,14 @@ export function Contact() {
                       <Linkedin className="h-5 w-5 text-primary" />
                       <div className="text-left">
                         <div className="font-medium">LinkedIn</div>
-                        <div className="text-sm text-muted-foreground">ravi-ranjanpkr</div>
+                        <div className="text-sm text-muted-foreground">ravi-ranjanpkr7978</div>
                       </div>
                     </a>
                   </Button>
 
                   <Button variant="outline" className="justify-start h-auto p-4 bg-transparent" asChild>
                     <a
-                      href="https://github.com/raviranjanpkr"
+                      href="https://github.com/githubravii"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center gap-3"
@@ -67,7 +67,7 @@ export function Contact() {
                       <Github className="h-5 w-5 text-primary" />
                       <div className="text-left">
                         <div className="font-medium">GitHub</div>
-                        <div className="text-sm text-muted-foreground">raviranjanpkr</div>
+                        <div className="text-sm text-muted-foreground">githubravii</div>
                       </div>
                     </a>
                   </Button>
@@ -76,7 +76,7 @@ export function Contact() {
                 <div className="pt-4 border-t border-border">
                   <div className="flex items-center gap-2 text-sm text-muted-foreground">
                     <MapPin className="h-4 w-4" />
-                    <span>Jharkhand, India</span>
+                    <span>Gurugram, Haryana, India</span>
                   </div>
                 </div>
               </CardContent>
